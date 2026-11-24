@@ -18,10 +18,11 @@ $text-muted: #707070;
 }
 
 body {
-    background-color: $cream-bg;
+    background-color: $yellow-accent;
     color: $black-main;
     font-family: 'Poppins', sans-serif;
     line-height: 1.6;
+    padding: 60px 0;
 }
 
 .container {
@@ -125,7 +126,7 @@ header {
             color: $cream-bg;
             background-color: $black-main;
             padding: 16px 36px;
-            border-radius: 8px;
+            border-radius: 50px;
             font-weight: 600;
             border: 2px solid $black-main;
             transition: all 0.3s ease;
@@ -182,13 +183,13 @@ main {
     background-color: $black-main;
     color: $cream-bg;
     padding: 60px 0;
+    max-width: 1200px;
+    margin: 0 auto;
 
     .about {
-        margin-top: 60px;
-        display: grid;
-        grid-template-columns: 1fr 1fr 1fr;
+        display: flex;
+        flex-direction: column;
         gap: 30px;
-        justify-content: center;
         padding: 40px;
     }
 }
@@ -196,7 +197,7 @@ main {
 .about {
 
     &_title {
-    margin: 30px 0;
+    margin: 10px 0 30px 0;
     grid-column: 1/-1;
     text-align: center;
 
@@ -229,21 +230,6 @@ main {
         }
     }
 
-    img {
-        width: 300px;
-        animation: DownSection .5s ease-in-out forwards;
-        cursor: pointer;
-        grid-row: 2;
-        max-width: 100%;
-        border-radius: 4px;
-        filter: blur(0);
-
-            &:hover {
-                transition: .5s ease-in;
-                filter: blur(1px);
-            }
-        }
-
     &_content {
         animation: UpSection .6s ease-in-out forwards;
         grid-column: 2/-1;
@@ -256,6 +242,8 @@ main {
         display: grid;
         grid-column: 1/-1;
         grid-template-columns: 1fr 1fr;
+
+
 
         h1 {
             font-size: 2.3;
@@ -384,12 +372,15 @@ main {
 
 .services {
     margin-top: -30px;
-    padding: 60px;
+    padding: 60px 20px;
     background-color: $cream-bg;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 .my_services {
-    padding: 60px;
+    padding: 20px;
 
     ul {
         display: flex;
@@ -400,7 +391,7 @@ main {
 
         li {
             cursor: pointer;
-            border-radius: 10px;
+            border-radius: 40px;
             position: relative;
             padding: 20px;
             display: flex;
@@ -410,7 +401,7 @@ main {
             gap: 20px;
             text-align: center;
             max-width: 300px;
-            height: 300px;
+            height: 400px;
             background-color: $black-main;
 
             i {
@@ -433,7 +424,7 @@ main {
             &::before {
                 content: '';
                 transition: .5s ease-in-out;
-                border-radius: 6px;
+                border-radius: 40px;
                 width: 0px;
                 height: 0px;
                 position: absolute;
@@ -446,7 +437,7 @@ main {
             &::after {
                 content: '';
                 transition: .5s ease-in-out;
-                border-radius: 6px;
+                border-radius: 40px;
                 width: 0px;
                 height: 0px;
                 position: absolute;
@@ -479,6 +470,8 @@ main {
     color: $cream-bg;
     background-color: $black-main;
     padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
 }
 
 .generic_resume {
@@ -495,7 +488,7 @@ main {
         background-color: $yellow-accent;
         justify-self: start;
         padding: 10px;
-        border-radius: 3px;
+        border-radius: 50px;
         color: $black-main;
 
         i {
@@ -526,7 +519,7 @@ main {
             display: none;
             padding: 40px;
             position: relative;
-            border-radius: 10px;
+            border-radius: 50px;
 
             &.active {
                 display: block;
@@ -590,7 +583,7 @@ main {
             display: none;
             padding: 40px;
             position: relative;
-            border-radius: 10px;
+            border-radius: 50px;
 
             &.active {
                 display: block;
@@ -647,7 +640,7 @@ main {
 
     h2 {
         padding: 10px 30px;
-        border-radius: 3px;
+        border-radius: 50px;
         background-color: $yellow-accent;
         font-size: 1.5rem;
         font-family: 'Poppins';
@@ -691,7 +684,7 @@ main {
     h2 {
         grid-column: 1/-1;
         padding: 10px 30px;
-        border-radius: 3px;
+        border-radius: 50px;
         font-size: 1.5rem;
         font-family: 'Poppins';
         background-color: $yellow-accent;
@@ -716,7 +709,7 @@ main {
             align-items: center;
             gap: 15px;
             padding: 20px;
-            border-radius: 8px;
+            border-radius: 50px;
             min-width: 220px;
             transition: transform 0.3s ease, border-color 0.3s ease;
 
@@ -813,6 +806,8 @@ main {
     justify-content: center;
     gap: 30px;
     background-color: $cream-bg;
+    max-width: 1200px;
+    margin: 0 auto;
 
     ul {
         display: flex;
@@ -827,7 +822,7 @@ main {
         border: 2px solid $text-muted;
         padding: 6px 20px;
         color: $cream-bg;
-        border-radius: 5px;
+        border-radius: 50px;
 
         &.active {
             background-color: $yellow-accent; 
@@ -858,12 +853,12 @@ main {
                 height: 100%;
                 border-radius: 4px;
                 cursor: pointer;
-                border-radius: 10px;
+                border-radius: 40px;
             }
         }
     }
 
-    a {
+    .projects_button {
         background-color: $black-main;
         text-decoration: none;
         justify-self: center;
@@ -890,6 +885,8 @@ main {
 footer {
     background-color: $black-main;
     padding: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
 
     .footer_comercial {
         text-align: center;

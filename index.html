@@ -13,28 +13,28 @@
         <nav>
             <ul aria-label="Navegação Primaria" class="navigation-first">
                 <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#resume">Resume</a></li>
-                <li><a href="#portfolio">Portfolio</a></li>
-                <li><a href="#pricing">Pricing</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#about">Sobre Mim</a></li>
+                <li><a href="#resume">Especialidades</a></li>
+                <li><a href="#portfolio">Meu Resumo</a></li>
+                <li><a href="#pricing">Meus Projetos</a></li>
+                <li><a href="#contact">Contato</a></li>
             </ul>
             <i class="fa-solid fa-bars menu-hamburger"></i>
         </nav>
     </header>
-    <section aria-label="seção currículo download Daniel" class="section-div">
+    <section aria-label="seção currículo download Daniel" class="section-div" id="home">
         <div>
             <h2>Olá! Eu sou</h2>
             <h2 class="typing">Full Stack Java Developer and UX/UI Design</h2>
             <p>
-                Sou Daniel, desenvolvedor Full Stack formado pela EBAC, com interesse em tecnologia, inovação e desenvolvimento de software.
+                Desenvolvedor Full Stack Java formado pela EBAC, com sólida base em tecnologias backend (Spring Boot, Hibernate, PostgreSQL) e frontend (React, TypeScript, SCSS). Apaixonado por criar aplicações web eficientes e focado em boas práticas de UX/UI.
             </p>
-            <a href="#">Download CV</a>
+            <a href="./docs/Curriculo_Daniel_de_Souza_Alves.pdf" download="Curriculo_Daniel_de_Souza_Alves.pdf">Download CV</a>
         </div>
         <img src="./img/Foto-Pessoal-SemFundo.png" alt="Foto Pessoal">
     </section>
     <main>
-        <article aria-label="seção sobre mim" class="about">
+        <article aria-label="seção sobre mim" class="about" id="about">
             <div class="about_title">
                 <h1>Sobre mim</h1>
                 <p>
@@ -45,20 +45,19 @@
                     <span></span>
                 </div>
             </div>
-            <img src="./img/Foto-Pessoal-SemFundo.png" alt="Foto Pessoal">
             <div class="about_content">
                 <div class="about_text">
-                    <h1>Eu sou - Daniel de Souza Alves</h1>
+                    <h1>Daniel de Souza Alves</h1>
                     <p>
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Odio perferendis velit nihil inventore quibusdam nam provident eum temporibus consequuntur necessitatibus, quo molestiae officia consectetur dignissimos cum dolor enim pariatur ullam.
+                        Sou um desenvolvedor Full Stack em constante evolução, unindo lógica de programação robusta no backend com interfaces limpas e responsivas no frontend. Minha formação pela EBAC me proporcionou vivência prática no desenvolvimento de APIs REST seguras, arquitetura em camadas e integração com bancos de dados relacionais.
                         <br>
                         <br>
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Odio perferendis velit nihil inventore quibusdam nam provident eum temporibus consequuntur necessitatibus, quo molestiae officia consectetur dignissimos cum dolor enim pariatur ullam.
+                        Além da engenharia de software, busco aprofundar meus conhecimentos em Design UX/UI para garantir que cada produto entregue não seja apenas funcional sob o capô, mas também proporcione uma experiência de uso intuitiva e agradável para o usuário final.
                     </p>
                 </div>
                 <div class="about_info">
-                    <p><i class="fa-solid fa-calendar-days"></i>Data de Nascimento: 21/10/2007</p>
-                    <!-- <p><i class="fa-solid fa-laptop-code"></i>Freelancer: 21/10/2007</p> -->
+                    <p><i class="fa-solid fa-calendar-days"></i>Data de Nascimento: 27/10/2007</p>
+                    <p><i class="fa-solid fa-laptop-code"></i>Freelancer: 21/07/2026</p>
                     <p><i class="fa-solid fa-location-dot"></i>Endereço: Rio de Janeiro</p>
                     <p><i class="fa-solid fa-flag"></i>Nacionalidade: Brasileira</p>
                     <p><i class="fa-solid fa-phone-volume"></i>Celular: (21) 97372 - 7511</p>
@@ -68,10 +67,10 @@
             </div>
         </article>
     </main>
-    <section class="services">
+    <section class="services" id="resume">
         <div class="about_title">
-                <h1>Sobre mim</h1>
-                <p>Perfil Profissional</p>
+                <h1>Especialidades</h1>
+                <p>Áreas de atuação e competências técnicas</p>
                 <div aria-label="seção apenas de ilustrações de botões">
                     <span></span>
                     <span></span>
@@ -81,42 +80,42 @@
             <div class="my_services">
                 <ul aria-label="Navagação Secundária">
                     <li>
-                        <i class="fa-sharp fa-solid fa-pen-to-square"></i>
-                        <h3>Web Design</h3>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum, aut.</p>
+                        <i class="fa-solid fa-server"></i>
+                        <h3>Backend Development</h3>
+                        <p>Desenvolvimento de APIs REST escaláveis utilizando Java, Spring Boot, Spring Data JPA e Hibernate, com foco em segurança (Spring Security + JWT).</p>
                     </li>
                     <li>
-                        <i class="fa-sharp fa-solid fa-pen-to-square"></i>
-                        <h3>Web Design</h3>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum, aut.</p>
+                        <i class="fa-solid fa-desktop"></i>
+                        <h3>Frontend Engineering</h3>
+                        <p>Construção de interfaces dinâmicas e responsivas utilizando React, TypeScript, Redux Toolkit, HTML5, SCSS e JavaScript moderno.</p>
                     </li>
                     <li>
-                        <i class="fa-sharp fa-solid fa-pen-to-square"></i>
-                        <h3>Web Design</h3>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum, aut.</p>
+                        <i class="fa-solid fa-palette"></i>
+                        <h3>UX/UI Design</h3>
+                        <p>Pesquisa, prototipagem e aplicação de boas práticas de design de experiência do usuário para garantir fluxos intuitivos e visuais atraentes.</p>
                     </li>
                     <li>
-                        <i class="fa-sharp fa-solid fa-pen-to-square"></i>
-                        <h3>Web Design</h3>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum, aut.</p>
+                        <i class="fa-solid fa-database"></i>
+                        <h3>Banco de Dados & ORM</h3>
+                        <p>Modelagem, gerenciamento e persistência de dados utilizando bancos relacionais como PostgreSQL e MySQL com alta performance.</p>
                     </li>
                     <li>
-                        <i class="fa-sharp fa-solid fa-pen-to-square"></i>
-                        <h3>Web Design</h3>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum, aut.</p>
+                        <i class="fa-solid fa-sitemap"></i>
+                        <h3>Arquitetura & Qualidade</h3>
+                        <p>Aplicação de Arquitetura em Camadas, Programação Orientada a Objetos (POO), tratamento global de exceções e documentação com Swagger/OpenAPI.</p>
                     </li>
                     <li>
-                        <i class="fa-sharp fa-solid fa-pen-to-square"></i>
-                        <h3>Web Design</h3>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum, aut.</p>
+                        <i class="fa-solid fa-cloud-arrow-up"></i>
+                        <h3>DevOps & Deploy</h3>
+                        <p>Versionamento de código com Git/GitHub e implantação de aplicações em produção utilizando plataformas como Render e Vercel.</p>
                     </li>
                 </ul>
             </div>
     </section>
-    <div class="my_resume">
+    <div class="my_resume" id="portfolio">
         <div class="about_title">
                 <h1>Meu Resumo</h1>
-                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+                <p>Evolução profissional e base técnica</p>
                 <div aria-label="seção apenas de ilustrações de botões">
                     <span></span>
                     <span></span>
@@ -124,22 +123,22 @@
                 </div>
             </div>
             <div class="generic_resume">
-                <h2 class="experience"><i class="fa-solid fa-handshake"></i>EXPERIENCE</h2>
+                <h2 class="experience"><i class="fa-solid fa-handshake"></i>Experiência / Projetos em Destaque</h2>
                 <div class="experience_content">
                     <div>
-                        <span>2017-2019</span>
-                        <h3>UX/UI</h3>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Veniam.</p>
+                        <span>2025 – 2026</span>
+                        <h3>Full Stack Developer</h3>
+                        <p>Desenvolvimento de aplicações web end-to-end, destacando o ChurchHub (sistema completo com Spring Boot, autenticação JWT, PostgreSQL e painel administrativo em SCSS) e o site institucional para o Ministério Casa de Cura.</p>
                     </div>
                     <div>
-                        <span>2017-2019</span>
-                        <h3>UX/UI</h3>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Veniam.</p>
+                        <span>2026</span>
+                        <h3>Frontend & UX/UI Engineer</h3>
+                        <p>Construção do EPLAY, e-commerce dinâmico desenvolvido em React e TypeScript com gerenciamento de estado via Redux, consumo de API REST e validação de formulários com Formik e Yup.</p>
                     </div>
                     <div>
-                        <span>2017-2019</span>
-                        <h3>UX/UI</h3>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Veniam.</p>
+                        <span>2026</span>
+                        <h3>Backend Developer</h3>
+                        <p>Arquitetura e desenvolvimento da ContentHub API, API REST construída em Spring Boot com Spring Data JPA, Hibernate, Bean Validation, tratamento global de exceções e documentação com Swagger/OpenAPI</p>
                     </div>
                     <ul>
                         <li><i class="fa-sharp fa-solid fa-circle"></i></li>
@@ -147,17 +146,17 @@
                         <li><i class="fa-sharp fa-solid fa-circle"></i></li>
                     </ul>
                 </div>
-                <h2 class="education"><i class="fa-solid fa-book"></i>EDUCATION</h2>
+                <h2 class="education"><i class="fa-solid fa-book"></i>Educação</h2>
                 <div class="education_content">
                     <div>
-                        <span>2015-2019</span>
-                        <h3>Bachalor -University</h3>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium?</p>
+                        <span>2026 - 2026</span>
+                        <h3>Curso Profissionalizante - Desenvolvimento Full Stack Java — EBAC</h3>
+                        <p>Formação abrangente focada em ecossistema Java, Spring, POO, microsserviços e integração frontend-backend.</p>
                     </div>
                     <div>
-                        <span>2015-2019</span>
-                        <h3>Bachalor -University</h3>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium?</p>
+                        <span>2026 - Atual</span>
+                        <h3>Design UX/UI — EBAC</h3>
+                        <p>Aprofundamento em metodologias de design centrado no usuário, wireframes, protótipos e usabilidade web.</p>
                     </div>
                     <ul>
                         <li><i class="fa-sharp fa-solid fa-circle"></i></li>
@@ -199,16 +198,6 @@
                         </ul>
                     </div>
                     <div class="skill_content">
-                        <h3>BOOTSTRAP</h3>
-                        <ul>
-                            <li><i class="fa-sharp fa-solid fa-star"></i></li>
-                            <li><i class="fa-sharp fa-solid fa-star"></i></li>
-                            <li><i class="fa-sharp fa-solid fa-star"></i></li>
-                            <li><i class="fa-sharp fa-solid fa-star"></i></li>
-                            <li><i class="fa-sharp fa-solid fa-star"></i></li>
-                        </ul>
-                    </div>
-                    <div class="skill_content">
                         <h3>JAVASCRIPT</h3>
                         <ul>
                             <li><i class="fa-sharp fa-solid fa-star"></i></li>
@@ -229,7 +218,17 @@
                         </ul>
                     </div>
                     <div class="skill_content">
-                        <h3>SQL</h3>
+                        <h3>SPRINGBOOT</h3>
+                        <ul>
+                            <li><i class="fa-sharp fa-solid fa-star"></i></li>
+                            <li><i class="fa-sharp fa-solid fa-star"></i></li>
+                            <li><i class="fa-sharp fa-solid fa-star"></i></li>
+                            <li><i class="fa-sharp fa-solid fa-star"></i></li>
+                            <li><i class="fa-sharp fa-solid fa-star"></i></li>
+                        </ul>
+                    </div>
+                    <div class="skill_content">
+                        <h3>POSTGRESQL</h3>
                         <ul>
                             <li><i class="fa-sharp fa-solid fa-star"></i></li>
                             <li><i class="fa-sharp fa-solid fa-star"></i></li>
@@ -244,32 +243,40 @@
                     <ul>
                         <li>
                             <i class="fa-solid fa-mug-hot"></i>
-                            <span>1245</span>
-                            <p>Happy Clients</p>
+                            <div class="text-box">
+                                <span>70</span>
+                                <p>Repositórios e Projetos</p>
+                            </div>
                         </li>
                         <li>
                             <i class="fa-solid fa-medal"></i>
-                            <span>11</span>
-                            <p>Medal Projects</p>
+                            <div class="text-box">
+                                <span>+500</span>
+                                <p>Horas de Código e Estudos</p>
+                            </div>
                         </li>
                         <li>
                             <i class="fa-solid fa-user"></i>
-                            <span>6045</span>
-                            <p>User Rattings</p>
+                            <div class="text-box">
+                                <span>261</span>
+                                <p>Contribuições Registradas</p>
+                            </div>
                         </li>
                         <li>
                             <i class="fa-solid fa-users"></i>
-                            <span>289</span>
-                            <p>Awards Achieved</p>
+                            <div class="text-box">
+                                <span>100%</span>
+                                <p>Foco e Dedicação</p>
+                            </div>
                         </li>
                     </ul>
                 </div>
             </div>
     </div>
-    <section class="projects">
+    <section class="projects" id="pricing">
         <div class="about_title">
                 <h1>Meus Projetos</h1>
-                <p>Lorem ipsum dolor sit amet.</p>
+                <p>Aplicações desenvolvidas na prática — filtre por área</p>
                 <div aria-label="seção apenas de ilustrações de botões">
                     <span></span>
                     <span></span>
@@ -286,32 +293,31 @@
             </div>
             <div class="projects_storage">
                 <ul aria-label="Navegação de projetos e WebSites">
-                    <li id="backend"><img src="https://placehold.co/600x400" alt="teste"></li>
-                    <li id="backend"><img src="https://placehold.co/600x400" alt="teste"></li>
-                    <li id="backend"><img src="https://placehold.co/600x400" alt="teste"></li>
-                    <li id="frontend"><img src="https://placehold.co/600x400" alt="teste"></li>
-                    <li id="frontend"><img src="https://placehold.co/600x400" alt="teste"></li>
-                    <li id="frontend"><img src="https://placehold.co/600x400" alt="teste"></li>
-                    <li id="fullstack"><img src="https://placehold.co/600x400" alt="teste"></li>
-                    <li id="fullstack"><img src="https://placehold.co/600x400" alt="teste"></li>
+                    <li id="fullstack"><a href="https://church-hub-seven.vercel.app/" target="_blank"><img src="./img/ChurchHub.png" alt="ChurchHub"></a></li>
+                    <li id="backend"><a href="https://github.com/DanielSouza-de/ExemploVendasMod36/tree/main" target="_blank"><img src="./img/Sistema de Gestão de Vendas.png" alt="ChurchHub"></a></li>
+                    <li id="backend"><a href="https://github.com/DanielSouza-de/Projeto_Cadastro_de_Clientes/tree/main" target="_blank"><img src="./img/Sistema de Cadastro de Clientes.png" alt="ChurchHub"></a></li>
+                    <li id="frontend"><a href="https://efood-ivory-pi.vercel.app/" target="_blank"><img src="./img/EFOOD.png" alt="ChurchHub"></a></li>
+                    <li id="frontend"><a href="https://eplay-one.vercel.app/" target="_blank"><img src="./img/EPLAY.png" alt="ChurchHub"></a></li>
                 </ul>
             </div>
-            <a href="#">Carregar mais projetos</a>
+            <a class="projects_button" href="https://github.com/DanielSouza-de">Carregar mais projetos</a>
     </section>
-    <footer>
+    <footer id="contact">
         <div class="about_title">
-                <h1>Sobre mim</h1>
+                <h1>Vamos trabalhar juntos?</h1>
                 <p>
-                    Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                    Disponível para novos projetos e desafios como Full Stack Developer.
+                </p>
+                <p>
+                    Vamos bater um papo!
                 </p>
             </div>
             <nav aria-label="navegação de links sociais">
                 <ul class="footer_social">
-                    <li><i class="fa-brands fa-facebook-f"><a href="#"></a></i></li>
-                    <li><i class="fa-brands fa-twitter"><a href="#"></a></i></li>
-                    <li><i class="fa-brands fa-linkedin-in"><a href="#"></a></i></li>
-                    <li><i class="fa-brands fa-instagram"><a href="#"></a></i></li>
-                    <li><i class="fa-brands fa-github-alt"><a href="#"></a></i></li>
+                    <li><a href="https://wa.me/5521973727511" target="_blank"><i class="fa-brands fa-whatsapp"></i></a></li>
+                    <li><a href="https://www.linkedin.com/in/danielsouzade/" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                    <li><a href="https://www.instagram.com/itzdanielsouza/" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
+                    <li><a href="https://github.com/DanielSouza-de" target="_blank"><i class="fa-brands fa-github-alt"></i></a></li>
                 </ul>
             </nav>
             <p class="footer_comercial">

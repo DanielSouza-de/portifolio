@@ -91,37 +91,17 @@ generalButton.forEach((item, index)=>{
     })
 })
 
-function showList(list, buttom = "all") {
-    listaAll.forEach((item)=>{
+function showList(list, button = "all") {
+    listaAll.forEach((item) => {
         item.classList.remove('active');
-    })
-    if(buttom == 'backend'){
-        list[0].classList.add('active');
-        list[1].classList.add('active');
-        list[2].classList.add('active');
-    }
-
-    if(buttom == 'frontend'){
-        list[0].classList.add('active');
-        list[1].classList.add('active');
-        list[2].classList.add('active');
-    }
-
-    if(buttom == 'fullstack'){
-        list[0].classList.add('active');
-        list[1].classList.add('active');
-    }
-
-    if(buttom == 'all'){
-        list[0].classList.add('active');
-        list[1].classList.add('active');
-        list[2].classList.add('active');
-        list[3].classList.add('active');
-        list[4].classList.add('active');
-        list[5].classList.add('active');
-        list[6].classList.add('active');
-        list[7].classList.add('active');
-    }
+        
+        if (button === 'all') {
+            item.classList.add('active');
+        } 
+        else if (item.id === button) {
+            item.classList.add('active');
+        }
+    });
 }
 
 
@@ -145,3 +125,6 @@ generalButton.forEach((item)=>{
         }
     })
 })
+
+showList(listaAll, "all");
+removeClick(0);
