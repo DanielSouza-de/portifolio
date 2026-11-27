@@ -1,0 +1,80 @@
+@forward 'variable';
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: rgba($cream-bg, 0.85);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 25px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    border-radius: 24px 24px 0 0;
+    box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.12);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease, border-radius 0.3s ease;
+
+    &.scrolled {
+        background-color: rgba($cream-bg, 0.92);
+        box-shadow: 0 8px 28px rgba(0, 0, 0, 0.16);
+        border-radius: 0 0 20px 20px;
+    }
+
+    .menu-hamburger {
+        display: none;
+        cursor: pointer;
+    }
+
+    i {
+        color: $black-main;
+    }
+
+    h1 {
+        color: $black-main;
+        font-size: 2.2rem;
+        font-weight: 700;
+
+        span {
+            color: $yellow-accent;
+        }
+    }
+
+    .navigation-first {
+        display: flex;
+        gap: 30px;
+        align-items: center;
+
+        li a {
+            color: $black-main;
+            font-size: 1.05rem;
+            font-weight: 500;
+            position: relative;
+            padding-bottom: 5px;
+            transition: color 0.3s ease;
+
+            &::after {
+                content: '';
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                width: 0%;
+                height: 3px;
+                background-color: $yellow-accent;
+                transition: width 0.3s ease;
+            }
+
+            &:hover::after,
+            &.active::after {
+                width: 100%;
+            }
+
+            &.active {
+                color: $black-main;
+                font-weight: 700;
+            }
+        }
+    }
+}
