@@ -466,6 +466,8 @@ main {
 
 /* Experiencias */
 
+/* Experiencias e Educação (Unificados) */
+
 .my_resume {
     color: $cream-bg;
     background-color: $black-main;
@@ -478,18 +480,18 @@ main {
     padding: 30px;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    justify-content: center;
-    gap: 10px;
+    gap: 24px; // espaçamento melhor entre as duas colunas
     align-items: start;
 
     h2 {
-        font-family: 'Poppins';
+        font-family: 'Poppins', sans-serif;
         font-size: 1.5rem;
         background-color: $yellow-accent;
         justify-self: start;
-        padding: 10px;
+        padding: 10px 24px;
         border-radius: 50px;
         color: $black-main;
+        margin-bottom: 10px;
 
         i {
             margin-right: 10px;
@@ -498,128 +500,114 @@ main {
 }
 
 .experience {
-    margin-bottom: 30px;
     grid-column: 1;
     grid-row: 1;
+}
 
-    &_content {
+.education {
+    grid-column: 2;
+    grid-row: 1;
+}
 
-        ul {
-            color: $yellow-accent;
-            gap: 10px;
-            display: flex;
-            cursor: pointer;
-            margin-top: 20px;
-            justify-content: center;
+// Compartilha o mesmo estilo para ambos os blocos
+.experience_content,
+.education_content {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+
+    div {
+        // Visual escuro igual aos cards de "EM NÚMEROS"
+        background-color: #141414; // ou rgba(255, 255, 255, 0.03)
+        border: 1px solid rgba($yellow-accent, 0.3);
+        border-radius: 28px;
+        padding: 32px;
+        position: relative;
+        
+        // Padroniza a altura de TODOS os slides para não ficar um grande e outro pequeno
+        min-height: 250px; 
+        display: none;
+        flex-direction: column;
+        justify-content: center;
+        animation: DownSection .5s ease-in-out forwards;
+        transition: border-color 0.3s ease;
+
+        &:hover {
+            border-color: $yellow-accent;
         }
 
-        div {
-            background-color: $cream-bg;
-            animation: DownSection .5s ease-in-out forwards;
+        &.active {
+            display: flex; // usa flex no lugar de block para centralizar verticalmente
+        }
+
+        // Remove a setinha do balão antigo (se quiser manter, basta descomentar)
+        &::before {
             display: none;
-            padding: 40px;
-            position: relative;
-            border-radius: 50px;
+        }
+
+        span {
+            color: $yellow-accent;
+            font-family: 'Poppins', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        h3 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.25rem;
+            margin: 8px 0 12px;
+            color: $cream-bg; // texto claro no card escuro
+            line-height: 1.3;
+        }
+
+        p {
+            color: #b5b5b5; // cinza claro legível igual ao subtítulo de "EM NÚMEROS"
+            font-size: 1rem;
+            line-height: 1.6;
+            margin: 0;
+        }
+    }
+
+    ul {
+        color: rgba($yellow-accent, 0.35);
+        gap: 10px;
+        display: flex;
+        cursor: pointer;
+        margin-top: 18px;
+        justify-content: center;
+
+        li {
+            transition: color 0.3s ease, transform 0.2s ease;
+
+            &:hover {
+                color: rgba($yellow-accent, 0.7);
+            }
 
             &.active {
-                display: block;
+                color: $yellow-accent; // bolinha ativa fica amarela acesa
+                transform: scale(1.15);
             }
-
-            &::before {
-                content: '';
-                border-right: 30px solid transparent;
-                border-bottom: 30px solid $cream-bg;
-                position: absolute;
-                top: -20px;
-                left: 30px;
-                display: inline-block;
-            }
-
-            span {
-                color: $yellow-accent;
-                font-family: "Poppins";
-                font-weight: bold;
-            }
-
-            h3 {
-                font-family: 'Poppins';
-                margin: 10px 0;
-                color: $black-main;
-            }
-
-            p {
-                color: $text-muted;
-                font-size: 1.1rem;
-            }
-        }
-
-        ul li.active {
-            color: #3e3d3d;
         }
     }
 }
 
-/* Meus Diplomas e Cursos */
+// Responsividade para telas menores
+@media (max-width: 768px) {
+    .generic_resume {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
 
-.education {
-    margin-bottom: 30px;
-    grid-column: 2;
-    grid-row: 1;
+    .education {
+        grid-column: 1;
+        grid-row: 3; // fica logo abaixo do experience_content no mobile
+    }
 
-    &_content {
-
-        ul {
-            color: $yellow-accent;
-            gap: 10px;
-            display: flex;
-            cursor: pointer;
-            margin-top: 20px;
-            justify-content: center;
-        }
-
-        div {
-            background-color: $cream-bg;
-            animation: DownSection .5s ease-in-out forwards;
-            display: none;
-            padding: 40px;
-            position: relative;
-            border-radius: 50px;
-
-            &.active {
-                display: block;
-            }
-
-            &::before {
-                content: '';
-                border-right: 30px solid transparent;
-                border-bottom: 30px solid $cream-bg;
-                position: absolute;
-                top: -20px;
-                left: 30px;
-                display: inline-block;
-            }
-
-            span {
-                color: $yellow-accent;
-                font-family: "Poppins";
-                font-weight: bold;
-            }
-
-            h3 {
-                font-family: 'Poppins';
-                margin: 10px 0;
-                color: $black-main;
-            }
-
-            p {
-                color:$text-muted;
-                font-size: 1.1rem;
-            }
-        }
-
-        ul li.active {
-            color: #3e3d3d;
-        }
+    .experience_content div,
+    .education_content div {
+        min-height: 220px;
+        padding: 24px;
     }
 }
 
@@ -628,7 +616,7 @@ main {
 .cursos {
     margin-top: 50px;
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-columns: repeat(4, 1fr);
     align-items: start;
     padding: 30px;
     gap: 30px;
@@ -636,7 +624,9 @@ main {
 }
 
 .my_skill {
-    display: grid;
+    grid-column: 1 / 3; // Ocupa as 2 primeiras colunas para dar espaço às tags
+    display: flex;
+    flex-direction: column;
 
     h2 {
         padding: 10px 30px;
@@ -645,7 +635,7 @@ main {
         font-size: 1.5rem;
         font-family: 'Poppins';
         margin-bottom: 30px;
-        justify-self: start;
+        align-self: flex-start;
         color: $black-main;
 
         i {
@@ -654,22 +644,41 @@ main {
     }
 }
 
+.stack_group {
+    margin-bottom: 22px;
 
-.skill_content {
-    font-size: 1.5rem;
-    grid-column: 1/2;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 40px;
-    margin-top: 10px;
-    
     h3 {
-        font-size: 1.5rem;
+        font-size: 1.05rem;
+        font-family: 'Poppins';
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        color: $yellow-accent;
+        margin-bottom: 10px;
     }
 
-    ul {
+    .stack_tags {
         display: flex;
-        color: $yellow-accent;
+        flex-wrap: wrap;
+        gap: 10px;
+
+        li {
+            background-color: lighten($black-main, 7%);
+            color: $cream-bg;
+            border: 1.5px solid rgba($yellow-accent, 0.4);
+            padding: 8px 18px;
+            border-radius: 50px;
+            font-family: 'Poppins';
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+
+            &:hover {
+                transform: translateY(-2px);
+                border-color: $yellow-accent;
+                background-color: rgba($yellow-accent, 0.12);
+            }
+        }
     }
 }
 
@@ -703,19 +712,20 @@ main {
         gap: 20px;
 
         li {
-            background-color: $cream-bg;
-            border: 2px solid $cream-bg2;
+            background-color: lighten($black-main, 7%);
+            border: 1.5px solid rgba($yellow-accent, 0.4);
             display: flex;
             align-items: center;
             gap: 15px;
             padding: 20px;
             border-radius: 50px;
             min-width: 220px;
-            transition: transform 0.3s ease, border-color 0.3s ease;
+            transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
 
             &:hover {
-                transform: translateY(-3px);
+                transform: translateY(-2px);
                 border-color: $yellow-accent;
+                background-color: rgba($yellow-accent, 0.12);
             }
 
             i {
@@ -731,16 +741,16 @@ main {
 
             span {
                 font-size: 1.4rem;
-                color: $black-main;
+                color: $cream-bg;
                 font-family: 'Poppins';
                 font-weight: 700;
                 line-height: 1.2;
             }
 
             p {
-                color: $text-muted;
+                color: rgba($cream-bg, 0.75);
                 font-size: 0.85rem;
-                font-weight: 600;
+                font-weight: 500;
                 font-family: 'Poppins';
             }
         }
@@ -779,7 +789,7 @@ main {
             text-align: center;
             grid-template-columns: 1fr;
             justify-self: center;
-            grid-column: 1/-1;
+            grid-column: 1 / -1;
 
             h2 {
                 justify-self: center;
@@ -787,13 +797,17 @@ main {
         }
 
         .my_skill {
+            grid-column: 1 / -1;
             justify-self: center;
+            align-items: center;
+            text-align: center;
 
             h2 {
-                text-align: center;
-                grid-template-columns: 1fr;
-                justify-self: center;
-                grid-column: 1/-1;
+                align-self: center;
+            }
+
+            .stack_tags {
+                justify-content: center;
             }
         }
     }
